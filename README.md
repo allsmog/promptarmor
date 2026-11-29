@@ -2,7 +2,11 @@
 
 # promptarmor
 
-Prompt injection scanner for LLM applications. Tests whether your AI endpoint is vulnerable to jailbreaks, tool abuse, and other injection attacks.
+[![License MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![CI](https://github.com/allsmog/promptarmor/actions/workflows/ci.yml/badge.svg)](https://github.com/allsmog/promptarmor/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/allsmog/promptarmor.svg)](https://pkg.go.dev/github.com/allsmog/promptarmor)
+
+Go CLI for prompt-injection regression testing in LLM applications.
 
 Ships with 25 attack test cases. Returns CI-friendly exit codes so you can fail builds when vulnerabilities are detected.
 
